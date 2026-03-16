@@ -10,6 +10,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="15.1.1" />
     <ProjectReference Include="..\sample-dotnetcore-webapi-ef-infrastructure\sample-dotnetcore-webapi-ef-infrastructure.csproj" />
   </ItemGroup>
 
